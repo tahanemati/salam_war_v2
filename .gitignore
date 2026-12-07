@@ -1,0 +1,8 @@
+﻿.env
+*.db
+*.sql
+*.gz
+__pycache__/
+venv/
+.venv/
+import_pg_to_sqlite.py

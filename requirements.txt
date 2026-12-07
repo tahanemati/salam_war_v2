@@ -1,0 +1,11 @@
+aiogram>=3.13.0
+SQLAlchemy>=2.0.35
+alembic>=1.13.3
+asyncpg>=0.29.0
+aiosqlite>=0.20.0
+greenlet>=3.1.1
+redis>=5.1.1
+pydantic-settings>=2.5.2
+APScheduler>=3.10.4
+Pillow>=10.4.0
+jdatetime>=5.0.0
